@@ -30,9 +30,8 @@ Here are some ideas to get you started:
 
 # about
 
-- zh:
-喜欢二次元,打CS;可以相互关注,希望能在开源的互联网上留下过自己的痕迹。
-- English:
-like anime and playing Counter-Strike; we can follow each other. I hope to leave my mark on the open-source Internet.
-- Japanese:
-私はアニメとカウンターストライクをするのが好きです；私たちはお互いにフォローし合うことができます。私はオープンなインターネットに自分の痕跡を残したいと思っています。
+- zh:喜欢二次元,打CS;可以相互关注,希望能在开源的互联网上留下过自己的痕迹。
+- English:like anime and playing Counter-Strike; we can follow each other. I hope to leave my mark on the open-source Internet.
+
+All of my personal projects are licensed under the MIT + NO CLAUDE License (MITNC-1.0).
+
