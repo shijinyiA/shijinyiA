@@ -20,18 +20,15 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # contact information：
-1.[QQ](https://tenapi.cn/v2/qqcard?qq=3022056965)
-
-2.[Email](mailto:jinyiaa@qq.com)
-
-3.[Telegram](https://t.me/jinyiaa)
+[Email](mailto:jinyiaa@qq.com)
+[Telegram](https://t.me/jinyiaa)
 
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=shijinyiA)](https://github.com/shijinyiA)
 
 # about
 
-- zh:喜欢二次元,打CS;可以相互关注,希望能在开源的互联网上留下过自己的痕迹。
-- English:like anime and playing Counter-Strike; we can follow each other. I hope to leave my mark on the open-source Internet.
+- Zh:喜欢二次元;希望能在开源的互联网上留下过自己的痕迹。
+- En:like anime and playing Counter-Strike; we can follow each other.I hope to leave my mark on the open-source Internet.
 
-All of my personal projects are licensed under the MIT + NO CLAUDE License (MITNC-1.0).
+Most of my projects are licensed under the MIT + NO CLAUDE License (MITNC-1.0).
 
