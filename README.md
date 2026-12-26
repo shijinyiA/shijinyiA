@@ -29,6 +29,3 @@ Here are some ideas to get you started:
 
 - Zh:喜欢二次元;希望能在开源的互联网上留下过自己的痕迹。
 - En:like anime and playing Counter-Strike; we can follow each other.I hope to leave my mark on the open-source Internet.
-
-Most of my projects are licensed under the MIT + NO CLAUDE License (MITNC-1.0).
-
