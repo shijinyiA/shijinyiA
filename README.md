@@ -27,5 +27,5 @@ Here are some ideas to get you started:
 
 # about
 
-- Zh:喜欢二次元;希望能在开源的互联网上留下过自己的痕迹。
-- En:like anime and playing Counter-Strike; we can follow each other.I hope to leave my mark on the open-source Internet.
+- Zh:喜欢二次元;欢迎关注我呀！！希望能在开源的互联网上留下过自己的痕迹。
+- En:like anime; we can follow each other.I hope to leave my mark on the open-source Internet.
