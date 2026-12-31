@@ -2,9 +2,6 @@
 
 # Hello
 
-# Frequently used websites:
-![OpenAI](https://img.shields.io/badge/OpenAI-412991.svg?style=for-the-badge&logo=OpenAI&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000.svg?style=for-the-badge&logo=Vercel&logoColor=white) 
-
 <!--
 **shijinyiA/shijinyiA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
