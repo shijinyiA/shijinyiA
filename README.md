@@ -23,8 +23,6 @@ Here are some ideas to get you started:
 [Email](mailto:jinyiaa@qq.com)
 [Telegram](https://t.me/jinyiaa)
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=shijinyiA)](https://github.com/shijinyiA)
-
 # about
 
 - Zh:喜欢二次元;欢迎关注我呀！！希望能在开源的互联网上留下过自己的痕迹。
